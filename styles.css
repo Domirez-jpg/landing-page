@@ -2,7 +2,6 @@
 
 body {
     font-family: "Roboto", sans-serif;
-
     padding: 0;
     margin: 0;
 }
@@ -15,10 +14,8 @@ h4 {
 
 ul {
     list-style-type: none;
-
     padding: 0;
     margin: 0;
-
     display: flex;
     gap: 16px;
 }
@@ -34,7 +31,6 @@ a {
     max-width: 1000px;
     margin: 0 auto;
     padding: 16px;
-
     display: flex;
 }
 
@@ -62,7 +58,52 @@ header {
     font-weight: bold;
 }
 
+
 /*HERO*/
+
+.hero {
+    background: #1F2937;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 16px;
+    gap: 32px;
+}
+
+.child-container {
+    flex: 1;
+}
+
+.text {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.title.text {
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero-button {
+    background: #3882F6;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 4px 18px;
+}
+
+.img-place {
+    background-color: gray;
+    color: #E5E7EB;
+    height: 221px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 
 /*INFORMATION*/
