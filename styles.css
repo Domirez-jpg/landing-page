@@ -115,7 +115,7 @@ header {
     justify-content:center;
     align-items: center;
     flex-direction: column;
-    padding: 50px 16px;
+    padding: 60px 16px;
 }
 
 .card-information {
@@ -124,7 +124,7 @@ header {
     align-items: center;
     text-align: center;
     flex-wrap:wrap;
-    margin-top: 50px;
+    margin-top: 60px;
     margin-bottom: 100px;
     gap: 100px;
 }
@@ -150,6 +150,27 @@ img {
 
 /*QUOTE*/
 
+.quote {
+    background: #E5E7EB;
+}
+
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    padding: 100px 16px;
+}
+
+.quote-text {
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote-autor {
+    align-self: flex-end;
+    padding: 16px 64px
+}
 
 /*CTA*/
 
