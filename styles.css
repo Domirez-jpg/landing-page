@@ -172,7 +172,33 @@ img {
     padding: 16px 64px
 }
 
+
 /*CTA*/
 
+.cta-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 16px;
+}
+
+.cta-card {
+    background: #3882F6;
+    height: 100px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 128px;
+}
+
+.cta-button {
+    background: #3882F6;
+    font-weight: bold;
+    border: 2px solid #F9FAF8;
+    border-radius: 5px;
+    padding: 8px 30px;
+}
 
 /*FOOTER*/
